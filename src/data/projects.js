@@ -1,0 +1,98 @@
+export const projects = [
+  {
+    number: '01',
+    name: 'AquaSense',
+    fullTitle: 'Intelligent Campus Management and Demand Prediction System',
+    category: 'IoT | Machine Learning | Web Development',
+    technologies: ['ESP32', 'Firebase', 'Python', 'Machine Learning', 'Web Development'],
+    description:
+      'An intelligent campus water management system that combines IoT hardware and machine learning to monitor water consumption and predict future demand.',
+    problem: 'Improve water usage visibility and support data-driven resource management.',
+    implementation:
+      'ESP32 and sensor hardware publish readings to Firebase, where usage history is stored and processed before visualizing trends and predictions.',
+    features: [
+      'ESP32 and flow sensor-based real-time water monitoring',
+      'Firebase Realtime Database integration',
+      'Live sensor monitoring and historical usage storage',
+      'Gradient Boosting Regression model for 30-day demand prediction',
+      'Web dashboard for flow, consumption, and predicted demand',
+      'Remote pump ON/OFF control through Firebase commands',
+    ],
+    impact: 'Designed to improve water usage visibility, support data-driven resource management, and help reduce potential water wastage.',
+    visual: 'water',
+    github: 'https://github.com/Santha16ram/Intelligent-Campus-Water-Management-and-Demand-Prediction-System',
+    live: '',
+  },
+  {
+    number: '02',
+    name: 'Sentiment IQ',
+    fullTitle: 'Sentiment IQ: Real-Time Customer Satisfaction Predictor',
+    category: 'Machine Learning | NLP | Backend Development',
+    technologies: ['Python', 'Flask', 'BeautifulSoup', 'Scikit-learn', 'NLP', 'Matplotlib'],
+    description:
+      'A machine learning-powered web application that analyzes e-commerce reviews and predicts customer sentiment.',
+    problem: 'Transform large volumes of unstructured review text into useful customer satisfaction signals.',
+    implementation:
+      'A Flask application combines review scraping, NLP preprocessing, weighted sentiment classification, and generated analytics views.',
+    features: [
+      'Multi-strategy BeautifulSoup review scraping pipeline',
+      'Positive, neutral, and negative sentiment classification',
+      'Weighted ensemble combining Naive Bayes and a custom lexicon-based scorer',
+      'Recency-bias mechanism for contrastive clauses',
+      'Real-time analytics dashboards',
+      'Rating distribution and recommendation analysis',
+    ],
+    highlights: ['Approximately 86% accuracy', 'Evaluated on 23,000 labeled reviews', '80/20 weighting mechanism for contrastive clauses'],
+    visual: 'sentiment',
+    github: 'https://github.com/Santha16ram/Real-Time-Customer-Satisfaction-Prediction',
+    live: '',
+  },
+  {
+    number: '03',
+    name: 'DropZone',
+    fullTitle: 'DropZone: Temporary File Sharing',
+    category: 'MERN Stack | File Sharing',
+    technologies: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Cloudinary', 'bcrypt', 'Multer'],
+    description:
+      'A temporary file-sharing application built with the MERN stack. Upload files and share them with anyone using a link.',
+    problem: 'Make it simple to share files with other people without a complicated handoff.',
+    implementation:
+      'A MERN application using Multer for file uploads, Cloudinary for file storage, and bcrypt as part of its authentication tooling.',
+    features: [
+      'Temporary file sharing',
+      'Upload and share files using a link',
+      'Cloudinary-backed file handling',
+    ],
+    visual: 'board',
+    github: 'https://github.com/Santha16ram/DropZone',
+    live: '',
+  },
+  {
+    number: '04',
+    name: 'DevForge',
+    fullTitle: 'DevForge: Project Management Platform',
+    category: 'Java | Full-Stack Development',
+    technologies: ['Java', 'Spring Boot', 'Maven', 'JDBC', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    description:
+      'A full-stack project management application designed to track projects, manage tasks, and organize code snippets through a REST API and single-page frontend.',
+    problem: 'Provide a single application for organizing projects, task progress, priorities, and reusable code snippets.',
+    implementation:
+      'A controller, service, and DAO-based backend exposes REST APIs using DTOs and raw JDBC, with a JavaScript single-page frontend.',
+    features: [
+      'Project tracking',
+      'Task management by status and priority',
+      'Code snippet management',
+      'REST API',
+      'Single-page frontend',
+      'Layered controller, service, and DAO architecture',
+      'Raw JDBC integration with MySQL',
+      'DTO-based application structure',
+      'Global exception handling',
+      'JUnit and Spring integration testing',
+      'Regex-based input validation',
+    ],
+    visual: 'board',
+    github: 'https://github.com/Santha16ram/DevForge',
+    live: '',
+  },
+]
